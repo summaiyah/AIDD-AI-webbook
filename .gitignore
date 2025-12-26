@@ -1,0 +1,33 @@
+# Gitignore for AI Book Project
+
+# Node.js/Docusaurus
+node_modules/
+dist/
+build/
+.env*
+my-book/build/
+my-book/node_modules/
+my-book/.docusaurus/
+my-book/docusaurus-debug/
+
+# Python/ROS 2
+__pycache__/
+*.pyc
+.venv/
+venv/
+install/
+log/
+build/
+
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+*.log
+*.bak
+*.orig
+*.swp
+*.swo
