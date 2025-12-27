@@ -5,8 +5,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'My Site',
-  tagline: 'Dinosaurs are cool',
+  title: 'The robotic nervous system',
+  tagline: 'Robots are cool',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -40,7 +40,7 @@ const config: Config = {
       'classic',
       {
         docs: {
-          routeBasePath: '/', // Serve docs from the root
+          sidebarPath: './sidebars.ts',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
@@ -83,29 +83,11 @@ const config: Config = {
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'module1Sidebar', // Link to Module 1 sidebar
+          sidebarId: 'bookSidebar',
           position: 'left',
-          label: 'Module 1',
+          label: 'Book',
         },
-        {
-          type: 'docSidebar',
-          sidebarId: 'module2Sidebar', // Link to Module 2 sidebar
-          position: 'left',
-          label: 'Module 2',
-        },
-        {
-          type: 'docSidebar',
-          sidebarId: 'module3Sidebar', // Link to Module 3 sidebar
-          position: 'left',
-          label: 'Module 3',
-        },
-        {
-          type: 'docSidebar',
-          sidebarId: 'module4Sidebar', // Link to Module 4 sidebar
-          position: 'left',
-          label: 'Module 4',
-        },
-        // Removed blog link, as it's not part of the book's core modules
+        {to: '/blog', label: 'Blog', position: 'left'},
         {
           href: 'https://github.com/facebook/docusaurus',
           label: 'GitHub',

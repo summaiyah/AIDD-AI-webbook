@@ -29,9 +29,15 @@
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design. All principles must be adhered to. See `.specify/memory/constitution.md` for full details.*
 
-[Gates determined based on constitution file]
+- [ ] **I. Accuracy and Verifiability**: Is all information verifiable and from trusted sources?
+- [ ] **II. Clarity and Professionalism**: Is the language clear, professional, and suitable for a tech-savvy audience?
+- [ ] **III. Reproducibility and Deployability**: Is the solution fully reproducible and deployable to GitHub Pages?
+- [ ] **IV. Interactivity and User Experience**: Does the feature enhance interactivity and user experience?
+- [ ] **V. Technology Stack Adherence**: Does the plan adhere to the specified technology stack (Docusaurus, FastAPI, etc.)?
+- [ ] **VI. Spec-Driven Development**: Is the work being performed following SDD practices using Spec-Kit Plus?
+- [ ] **VII. Comprehensive Content**: Does this work contribute to the goal of 10+ chapters with interactive examples?
 
 ## Project Structure
 

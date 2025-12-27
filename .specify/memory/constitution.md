@@ -1,55 +1,74 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 0.0.0 -> 1.0.0
+- List of modified principles:
+  - [PRINCIPLE_1_NAME] -> I. Accuracy and Verifiability
+  - [PRINCIPLE_2_NAME] -> II. Clarity and Professionalism
+  - [PRINCIPLE_3_NAME] -> III. Reproducibility and Deployability
+  - [PRINCIPLE_4_NAME] -> IV. Interactivity and User Experience
+  - [PRINCIPLE_5_NAME] -> V. Technology Stack Adherence
+  - [PRINCIPLE_6_NAME] -> VI. Spec-Driven Development
+- Added sections:
+  - VII. Comprehensive Content
+  - Constraints and Success Criteria
+- Removed sections: None
+- Templates requiring updates:
+  - ✅ .specify/templates/plan-template.md
+  - ✅ .specify/templates/spec-template.md
+  - ✅ .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+# AI/Spec-Driven Book Creation with RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Accuracy and Verifiability
+All content, especially code examples and technical explanations, must be accurate and verifiable. All information must come from verified sources. The project will leverage Spec-Kit Plus and Claude Code to ensure high standards of accuracy.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clarity and Professionalism
+The book is aimed at a tech-savvy audience. The language must be clear, concise, and maintain a professional technical tone throughout.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Reproducibility and Deployability
+All code examples and projects must be fully reproducible by the reader. The final book, including the chatbot, must be deployable to GitHub Pages. All necessary code and configuration files must be provided.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Interactivity and User Experience
+The book will feature an embedded RAG chatbot to provide an interactive learning experience. The chatbot's responses must be reliable and based on the user-selected text from the book. The overall user experience will be validated through user testing.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Technology Stack Adherence
+The project will adhere to a specific technology stack:
+- **Frontend/Book Structure**: Docusaurus
+- **Deployment**: GitHub Pages
+- **Chatbot**: OpenAI Agents/ChatKit SDKs
+- **Backend**: FastAPI
+- **Database**: Neon Serverless Postgres DB
+- **Vector Store**: Qdrant Cloud (Free Tier)
 
-### [PRINCIPLE_6_NAME]
+### VI. Spec-Driven Development
+The development process will strictly follow the Spec-Driven Development (SDD) methodology, using Spec-Kit Plus for managing specifications, plans, and tasks.
 
+### VII. Comprehensive Content
+The book must contain a minimum of 10 chapters, with each chapter including at least one interactive code example.
 
-[PRINCIPLE__DESCRIPTION]
+## Constraints and Success Criteria
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+This section outlines the key constraints and the criteria for success. These are non-negotiable and must be met for the project to be considered complete.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- **Constraints**:
+  - The project must use Spec-Kit Plus and Claude Code.
+  - The final product must be a fully deployable book with a working chatbot.
+  - All code and configurations must be provided.
+- **Success Criteria**:
+  - The book is successfully deployed on GitHub Pages.
+  - The chatbot answers questions reliably and accurately based on the book's content.
+  - All code examples work as expected.
+  - User testing confirms the book's clarity and functionality.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+The project will follow a standard development workflow, including code reviews, testing, and quality gates to ensure the final product meets the required standards. All changes must be reviewed and approved before being merged.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is the authoritative guide for the project. All development activities must align with the principles and standards outlined in this document. Any amendments to this constitution require documentation, review, and approval.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-26 | **Last Amended**: 2025-12-26
